@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>KAYZOS - ARCHIVE</title>
+    <style>
+        body { background: #ffffff; color: #000000; font-family: 'Helvetica', sans-serif; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; }
+        .header { text-align: center; margin-bottom: 60px; }
+        .logo { font-size: 32px; font-weight: 800; letter-spacing: 10px; text-transform: uppercase; }
+        .shop-container { width: 100%; max-width: 500px; }
+        .product { border-top: 1px solid #000; padding: 40px 0; }
+        .title { font-size: 18px; font-weight: bold; margin-bottom: 10px; }
+        .price { font-size: 16px; margin-bottom: 20px; }
+        label { display: block; font-size: 11px; margin-bottom: 5px; text-transform: uppercase; font-weight: bold; }
+        select, input { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #000; background: #fff; font-size: 14px; }
+        button { width: 100%; padding: 15px; background: #000; color: #fff; border: none; font-weight: bold; cursor: pointer; text-transform: uppercase; }
+        .footer { margin-top: 80px; font-size: 10px; text-transform: uppercase; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">KAYZOS</div>
+    </div>
+
+    <div class="shop-container">
+        <div class="product">
+            <div class="title">CYBER STAR TEE</div>
+            <div class="price">3000 DA</div>
+            
+            <form action="https://formspree.io/f/yazzzzx1@gmail.com" method="POST">
+                <label>Taille</label>
+                <select name="Taille">
+                    <option>S</option><option>M</option><option>L</option><option>XL</option>
+                </select>
+
+                <label>Nom Complet</label>
+                <input type="text" name="Nom" required>
+
+                <label>Téléphone</label>
+                <input type="tel" name="Tel" required>
+
+                <label>Mode de livraison</label>
+                <select name="Livraison" required>
+                    <option value="Yalidine">YALIDINE (Dépôt/Domicile)</option>
+                    <option value="YaLaMaison">YA LA MAISON (Domicile)</option>
+                </select>
+
+                <label>Wilaya</label>
+                <select name="Wilaya" required>
+                    <option>Adrar</option><option>Alger</option><option>Oran</option><option>Sétif</option><option>... (Ajoute tes 58 wilayas)</option>
+                </select>
+
+                <button type="submit">Commander</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 KAYZOS - PREMIUM STREETWEAR
+    </div>
+</body>
+</html>
